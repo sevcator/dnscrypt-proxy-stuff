@@ -269,6 +269,7 @@ api.venyoo.ru
 api.wavesend.ru
 api.zmqdez.ru
 apistats.rg.ru
+app-30e9a549-7da7-440d-8bb8-f6403ac1d817.justns.ru
 app.uaas.yandex.ru
 appmetrica.yandex.com
 appmetrica.yandex.ru
@@ -1239,6 +1240,7 @@ www.alfa-medosmotr.ru
 www.all4wap.ru
 www.alloysteel.ru
 www.amt-k.ru
+www.app-30e9a549-7da7-440d-8bb8-f6403ac1d817.justns.ru
 www.audi-club.ru
 www.avramstroy.ru
 www.betsonsport.ru

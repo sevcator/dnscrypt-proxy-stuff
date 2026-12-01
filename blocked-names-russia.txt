@@ -432,7 +432,6 @@ counter.yandex.com
 counter.yandex.ru
 counters.adriver.ru
 cp.onicon.ru
-cp283170.tw1.ru
 cpa-elements.rambler.ru
 cpa.hh.ru
 cprojects.radar.imgsmail.ru
@@ -465,6 +464,7 @@ data.skwstat.ru
 data.videonow.ru
 data.winline.ru
 datatracking.ru
+dc27rzd.ru
 de.vsexshop.ru
 dell-partner.ru
 dienai.ru
@@ -623,6 +623,7 @@ imgstats.ad-tech.ru
 impression.appmetrica.yandex.com
 indetiske.ya.ru
 inetlog.ru
+info-billi.justns.ru
 info.kinoclub77.ru
 informer.yandex.ru
 init.videonow.ru
@@ -1254,11 +1255,11 @@ www.clck.ru
 www.cm894659.tw1.ru
 www.comagic.ru
 www.consultant-online.ru
-www.cp283170.tw1.ru
 www.ct145209.tw1.ru
 www.cu443604.tw1.ru
 www.cv313782.tw1.ru
 www.cw607278.tw1.ru
+www.dc27rzd.ru
 www.directadvert.ru
 www.drivenetwork.ru
 www.free-gluten.ru
@@ -1268,6 +1269,7 @@ www.greatgrace.ru
 www.h21.ru
 www.holm.ru
 www.homework.ru
+www.info-billi.justns.ru
 www.intimshop.ru
 www.iplogger.ru
 www.jps.ru

@@ -369,9 +369,7 @@ cdn.snsv.ru
 cdn2.adplay.ru
 cdn2.adrun.ru
 cdnrtbsape.ru
-cf052148.tw1.ru
 cf184382.tw1.ru
-cf450239.tw1.ru
 cf643008.tw1.ru
 checker.cityads.ru
 checks.botfaqtor.ru
@@ -396,7 +394,6 @@ cloud.radar.imgsmail.ru
 cloudshare.nocoshop.ru
 cm.p.altergeo.ru
 cm.tns-counter.ru
-cm894659.tw1.ru
 cnb.cnews.ru
 code.4hunqp.ru
 code.clicktex.ru
@@ -1088,6 +1085,7 @@ tag.digitaltarget.ru
 tagmanager.andata.ru
 tags.adriver.ru
 tags.soloway.ru
+tantralife.ru
 tapstat.ru
 tbmods.ru
 teasers.ru
@@ -1245,14 +1243,11 @@ www.app-30e9a549-7da7-440d-8bb8-f6403ac1d817.justns.ru
 www.audi-club.ru
 www.avramstroy.ru
 www.betsonsport.ru
-www.cf052148.tw1.ru
 www.cf184382.tw1.ru
-www.cf450239.tw1.ru
 www.cf643008.tw1.ru
 www.cityads.ru
 www.cj166972.tw1.ru
 www.clck.ru
-www.cm894659.tw1.ru
 www.comagic.ru
 www.consultant-online.ru
 www.ct145209.tw1.ru
@@ -1288,6 +1283,7 @@ www.russianold.com
 www.shulepov.ru
 www.softout.ru
 www.startup.mobile.yandex.net
+www.tantralife.ru
 www.tinka.ru
 www.tns-counter.ru
 www.toptracker.ru

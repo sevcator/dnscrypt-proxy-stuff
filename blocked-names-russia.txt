@@ -269,7 +269,6 @@ api.venyoo.ru
 api.wavesend.ru
 api.zmqdez.ru
 apistats.rg.ru
-app-30e9a549-7da7-440d-8bb8-f6403ac1d817.justns.ru
 app.uaas.yandex.ru
 appmetrica.yandex.com
 appmetrica.yandex.ru
@@ -489,6 +488,7 @@ effad.ru
 egg.afisha.ru
 eimage.sendsay.ru
 elasticsearch.planeta-51.ru
+elegis-home.ilya-wordpress.ru
 elpadel.ru
 email-images.mindbox.ru
 enfieldshop.ru
@@ -683,6 +683,7 @@ lkoi3q.ru
 log.api-maps.yandex.ru
 log.rutube.ru
 log.strm.yandex.ru
+log222-service-account32-add.justns.ru
 logger.id.sber.ru
 logger.ivi.ru
 logs.adplay.ru
@@ -1238,7 +1239,6 @@ www.alfa-medosmotr.ru
 www.all4wap.ru
 www.alloysteel.ru
 www.amt-k.ru
-www.app-30e9a549-7da7-440d-8bb8-f6403ac1d817.justns.ru
 www.audi-club.ru
 www.avramstroy.ru
 www.betsonsport.ru
@@ -1251,6 +1251,7 @@ www.dc27rzd.ru
 www.demowp.lendprom.ru
 www.directadvert.ru
 www.drivenetwork.ru
+www.elegis-home.ilya-wordpress.ru
 www.free-gluten.ru
 www.gdeslon.ru
 www.goatse.ru
@@ -1265,6 +1266,7 @@ www.iplogger.ru
 www.jps.ru
 www.justclick.ru
 www.kontrolnaya-rabota.ru
+www.log222-service-account32-add.justns.ru
 www.mastertarget.ru
 www.mc.yandex.ru
 www.mir-stalkera.ru

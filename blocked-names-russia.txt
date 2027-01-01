@@ -454,7 +454,6 @@ data.skwstat.ru
 data.videonow.ru
 data.winline.ru
 datatracking.ru
-dc27rzd.ru
 de.vsexshop.ru
 dell-partner.ru
 demowp.lendprom.ru
@@ -463,6 +462,7 @@ digitaltarget.ru
 direct.yandex.net
 direct.yandex.ru
 directadvert.ru
+disneyplus.skpravoved.ru
 dl.metabar.ru
 dmg.digitaltarget.ru
 dmp-profiles.sbermarketing.ru
@@ -615,7 +615,6 @@ imgstats.ad-tech.ru
 impression.appmetrica.yandex.com
 indetiske.ya.ru
 inetlog.ru
-info-billi.justns.ru
 info.kinoclub77.ru
 informer.yandex.ru
 init.videonow.ru
@@ -1247,9 +1246,9 @@ www.cl809927.tw1.ru
 www.clck.ru
 www.comagic.ru
 www.consultant-online.ru
-www.dc27rzd.ru
 www.demowp.lendprom.ru
 www.directadvert.ru
+www.disneyplus.skpravoved.ru
 www.drivenetwork.ru
 www.elegis-home.ilya-wordpress.ru
 www.free-gluten.ru
@@ -1259,7 +1258,6 @@ www.greatgrace.ru
 www.h21.ru
 www.holm.ru
 www.homework.ru
-www.info-billi.justns.ru
 www.intimshop.ru
 www.ipko-pl-login.justns.ru
 www.iplogger.ru
